@@ -46,16 +46,24 @@ function updateActiveMenu() {
 	});
 	
 	// Update menu items
+	const isDarkTheme = document.documentElement.classList.contains('dark');
 	menuItems.forEach(item => {
 		const href = item.getAttribute('href').substring(1);
 		if (href === currentSection) {
 			item.classList.add('active');
-			item.classList.remove('text-[#424245]');
+			item.classList.remove('text-[#424245]', 'text-white');
 			item.classList.add('text-primary');
 		} else {
 			item.classList.remove('active');
 			item.classList.remove('text-primary');
-			item.classList.add('text-[#424245]');
+			// Use white for dark theme, dark gray for light theme
+			if (isDarkTheme) {
+				item.classList.remove('text-[#424245]');
+				item.classList.add('text-white');
+			} else {
+				item.classList.remove('text-white');
+				item.classList.add('text-[#424245]');
+			}
 		}
 	});
 	

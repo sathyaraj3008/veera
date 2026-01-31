@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Veera Engineering & Technologies - Full Background Hero</title>
+	<link rel="shortcut icon" type="image/x-icon" href="images/logo/VEERA_Black/icononly_transparent_nobuffer.png">
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- GSAP for advanced animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Font Awesome for social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="stylesheet" href="style.css">
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f88c31",
+                        "primary-light": "#f8ba47",
+                        "background-light": "#ffffff",
+                        "background-dark": "#101622",
+                        "neutral-surface": "#f5f5f7",
+                        "glass": "rgba(255, 255, 255, 0.1)",
+                    },
+                    fontFamily: {
+                        "display": ["-apple-system", "BlinkMacSystemFont", "SF Pro Display", "SF Pro Text", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"],
+                        "sans": ["-apple-system", "BlinkMacSystemFont", "SF Pro Text", "SF Pro Display", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px",
+                        "4xl": "2rem",
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'slide-in': 'slideIn 0.6s ease-out',
+                        'fade-in': 'fadeIn 0.8s ease-out',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'shimmer': 'shimmer 2s infinite',
+                        'blob': 'blob 7s infinite',
+                        'wave': 'wave 1.5s ease-in-out infinite',
+                        'typewriter': 'typewriter 4s steps(40) 1s 1 normal both',
+                        'bounce-subtle': 'bounce-subtle 2s infinite',
+                        'slide-in-left': 'slideInLeft 0.8s ease-out',
+                        'slide-in-right': 'slideInRight 0.8s ease-out',
+                        'tilt-shake': 'tiltShake 0.5s ease-in-out',
+                        'confetti-fall': 'confettiFall 5s linear infinite',
+                        'progress-fill': 'progressFill 2s ease-out forwards',
+                        'orbit': 'orbit 20s linear infinite',
+                        'pulse-border': 'pulseBorder 2s infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        slideIn: {
+                            '0%': { transform: 'translateY(30px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        slideInLeft: {
+                            '0%': { transform: 'translateX(-30px)', opacity: '0' },
+                            '100%': { transform: 'translateX(0)', opacity: '1' },
+                        },
+                        slideInRight: {
+                            '0%': { transform: 'translateX(30px)', opacity: '0' },
+                            '100%': { transform: 'translateX(0)', opacity: '1' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        glow: {
+                            '0%': { 'box-shadow': '0 0 20px rgba(248, 186, 71, 0.4)' },
+                            '100%': { 'box-shadow': '0 0 30px rgba(248, 186, 71, 0.8)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200px 0' },
+                            '100%': { backgroundPosition: '200px 0' },
+                        },
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        },
+                        wave: {
+                            '0%, 100%': { transform: 'rotate(0deg)' },
+                            '25%': { transform: 'rotate(5deg)' },
+                            '75%': { transform: 'rotate(-5deg)' },
+                        },
+                        typewriter: {
+                            '0%': { width: '0' },
+                            '100%': { width: '100%' },
+                        },
+                        'bounce-subtle': {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        tiltShake: {
+                            '0%, 100%': { transform: 'rotate(0deg)' },
+                            '25%': { transform: 'rotate(2deg)' },
+                            '75%': { transform: 'rotate(-2deg)' },
+                        },
+                        confettiFall: {
+                            '0%': { transform: 'translateY(-100px) rotate(0deg)', opacity: '1' },
+                            '100%': { transform: 'translateY(100vh) rotate(360deg)', opacity: '0' },
+                        },
+                        progressFill: {
+                            '0%': { width: '0%' },
+                            '100%': { width: 'var(--progress-width)' },
+                        },
+                        orbit: {
+                            '0%': { transform: 'rotate(0deg) translateX(100px) rotate(0deg)' },
+                            '100%': { transform: 'rotate(360deg) translateX(100px) rotate(-360deg)' },
+                        },
+                        pulseBorder: {
+                            '0%, 100%': { 'box-shadow': '0 0 0 0 rgba(248, 186, 71, 0.7)' },
+                            '50%': { 'box-shadow': '0 0 0 10px rgba(248, 186, 71, 0)' },
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+    
+</head>
+<body class="bg-background-light text-[#1d1d1f] font-sans antialiased selection:bg-primary/20 selection:text-primary overflow-x-hidden">
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- Header with Active Menu Indicator -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200">
+        <div class="max-w-[1200px] mx-auto px-6 h-16 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-2 hover-lift">
+    <img src="images/logo/VEERA_White/fulllogo_transparent_nobuffer.png" 
+         alt="Veera Engineering Logo" 
+         class="h-8 w-8">
+    <h1 class="font-bold text-lg tracking-tight text-[#1d1d1f]">Veera Engineering & Technologies</h1>
+</div>
+            
+            <!-- Desktop Navigation with Active Indicator -->
+            <nav class="desktop-nav flex items-center gap-8">
+                <a class="menu-item text-sm font-medium text-[#424245] hover:text-primary transition-all" href="#home">
+                    Home
+                </a>
+                <a class="menu-item text-sm font-medium text-[#424245] hover:text-primary transition-all" href="#services">
+                    Services
+                </a>
+                <a class="menu-item text-sm font-medium text-[#424245] hover:text-primary transition-all" href="#how-it-works">
+                    How It Works
+                </a>
+                <a class="menu-item text-sm font-medium text-[#424245] hover:text-primary transition-all" href="#results">
+                    Results
+                </a>
+                <a class="menu-item text-sm font-medium text-[#424245] hover:text-primary transition-all" href="#about">
+                    About
+                </a>
+                <a class="menu-item text-sm font-medium text-[#424245] hover:text-primary transition-all" href="#contact">
+                    Contact
+                </a>
+            </nav>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn md:hidden w-10 h-10 flex items-center justify-center rounded-lg hover:bg-gray-100 transition-colors" id="mobileMenuBtn">
+                <span class="material-symbols-outlined text-[#424245]">menu</span>
+            </button>
+            
+            <!-- CTA Button -->
+            <button class="hidden md:flex bg-primary hover:bg-primary-light text-white text-sm font-medium px-5 py-2.5 rounded-full transition-all hover-lift hover-glow hover:shadow-lg group relative overflow-hidden">
+                <span class="relative z-10">Talk to an Expert</span>
+                <span class="absolute inset-0 bg-gradient-to-r from-primary to-primary-light opacity-0 group-hover:opacity-100 transition-opacity duration-300"></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu (Hidden by default) -->
+        <div class="mobile-menu absolute top-16 left-0 right-0 bg-white border-t border-gray-200 shadow-lg hidden md:hidden" id="mobileMenu">
+            <div class="px-6 py-4 space-y-4">
+                <a class="block text-sm font-medium text-[#424245] hover:text-primary hover:bg-gray-50 px-4 py-2 rounded-lg transition-all" href="#home">
+                    Home
+                </a>
+                <a class="block text-sm font-medium text-[#424245] hover:text-primary hover:bg-gray-50 px-4 py-2 rounded-lg transition-all" href="#services">
+                    Services
+                </a>
+                <a class="block text-sm font-medium text-[#424245] hover:text-primary hover:bg-gray-50 px-4 py-2 rounded-lg transition-all" href="#how-it-works">
+                    How It Works
+                </a>
+                <a class="block text-sm font-medium text-[#424245] hover:text-primary hover:bg-gray-50 px-4 py-2 rounded-lg transition-all" href="#results">
+                    Results
+                </a>
+                <a class="block text-sm font-medium text-[#424245] hover:text-primary hover:bg-gray-50 px-4 py-2 rounded-lg transition-all" href="#about">
+                    About
+                </a>
+                <a class="block text-sm font-medium text-[#424245] hover:text-primary hover:bg-gray-50 px-4 py-2 rounded-lg transition-all" href="#contact">
+                    Contact
+                </a>
+                <button class="w-full bg-primary hover:bg-primary-light text-white text-sm font-medium px-5 py-2.5 rounded-full transition-all hover-lift mt-4">
+                    Talk to an Expert
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-16">
+        <!-- HOME SECTION -->
+        <section id="home" class="section-highlight relative min-h-screen flex items-center justify-center px-6 overflow-hidden">
+            <!-- Background Image -->
+            <div class="absolute inset-0 z-0">
+                <img src="images/Hi_Res/car-manufacturing-engineer-uses-laptop-vehicle-production.jpg" 
+                     alt="Engineering professional working in automotive manufacturing facility" 
+                     class="w-full h-full object-cover">
+                <!-- Dark Overlay for Text Readability -->
+                <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70"></div>
+            </div>
+            
+            <!-- Content -->
+            <div class="max-w-[1200px] mx-auto relative z-10 text-center">
+                <div class="mb-8 animate-fade-in">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-6 backdrop-blur-sm bg-white/20">
+                        <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                        <span class="text-sm font-medium text-white">Trusted by Fortune 500 Engineering Teams</span>
+                    </div>
+                </div>
+                
+                <h1 class="text-5xl md:text-8xl font-black tracking-tight mb-6 max-w-5xl mx-auto leading-[1.1] animate-slide-in">
+                    <span class="text-gradient">Early Clarity</span>
+                    <br class="hidden md:block"/>
+                    <span class="text-white">for Engineering Teams</span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl text-white/90 font-medium mb-10 max-w-2xl mx-auto leading-relaxed animate-fade-in animation-delay-300">
+                    Get early answers—before cost and timelines lock in. Build it right. The first time.
+                </p>
+                
+                <div class="flex flex-col items-center gap-6 animate-slide-in animation-delay-600">
+                    <button class="group relative bg-primary hover:bg-primary-light text-white text-base font-semibold px-10 py-4 rounded-full transition-all hover-lift overflow-hidden shadow-2xl">
+                        <span class="relative z-10 flex items-center gap-2">
+                            Talk to an Expert
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </span>
+                        <span class="absolute inset-0 bg-gradient-to-r from-primary to-primary-light animate-shimmer bg-[length:200px_100%]"></span>
+                    </button>
+                    
+                    <span class="text-sm font-medium text-white/90 glass px-4 py-2 rounded-full inline-flex items-center gap-2 backdrop-blur-sm bg-white/20">
+                        <span class="material-symbols-outlined text-primary text-base">bolt</span>
+                        For automotive teams working under tight timelines and high change pressure.
+                    </span>
+                </div>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 animate-bounce">
+                <a href="#services" class="text-white/70 hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined text-4xl">expand_more</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Value Propositions -->
+        <section class="py-24 px-6 bg-gradient-to-b from-white to-neutral-surface/50">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-5xl font-black tracking-tight text-[#1d1d1f] mb-4">
+                        Engineering <span class="text-gradient">Certainty</span>
+                    </h2>
+                    <p class="text-lg text-[#86868b] max-w-2xl mx-auto">Transform uncertainty into predictable outcomes with evidence-based validation</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="group relative glass p-8 rounded-3xl hover-lift hover-glow cursor-pointer transition-all duration-500 hover:scale-[1.02]">
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="relative z-10">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary to-primary-light flex items-center justify-center mb-6 animate-float">
+                                <span class="material-symbols-outlined text-white text-2xl">auto_awesome</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Avoid Late Rework</h3>
+                            <p class="text-[#86868b] leading-relaxed">Catch failure points before tooling starts with predictive simulation.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="group relative glass p-8 rounded-3xl hover-lift hover-glow cursor-pointer transition-all duration-500 hover:scale-[1.02]">
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="relative z-10">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary to-primary-light flex items-center justify-center mb-6 animate-float animation-delay-1000">
+                                <span class="material-symbols-outlined text-white text-2xl">rocket_launch</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Accelerate Timelines</h3>
+                            <p class="text-[#86868b] leading-relaxed">Move from design to validation 40% faster with automated workflows.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 3 -->
+                    <div class="group relative glass p-8 rounded-3xl hover-lift hover-glow cursor-pointer transition-all duration-500 hover:scale-[1.02]">
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="relative z-10">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary to-primary-light flex items-center justify-center mb-6 animate-float animation-delay-2000">
+                                <span class="material-symbols-outlined text-white text-2xl">verified</span>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Build Confidence</h3>
+                            <p class="text-[#86868b] leading-relaxed">Make evidence-based decisions backed by real-world simulation data.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GUIDE SECTION - We bring clarity early -->
+        <section class="py-24 px-6 bg-neutral-surface/50">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <!-- Image -->
+                    <div class="relative animate-fade-in">
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl hover-lift transition-all duration-500">
+                            <img src="images/Hi_Res/top-view-manager-sitting-while-colleague-asking-meeting-alimentation.jpg" 
+                                 alt="Engineers collaborating on design and engineering solutions" 
+                                 class="w-full h-auto object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Content -->
+                    <div class="text-center lg:text-left">
+                        <h2 class="text-3xl md:text-5xl font-black tracking-tight text-[#1d1d1f] mb-6">
+                            We bring clarity early—before manufacturing.
+                        </h2>
+                        <p class="text-lg text-[#86868b] mb-8 leading-relaxed">
+                            You don't need more people—you need earlier answers.
+                        </p>
+                        
+                        <div class="flex flex-wrap justify-center lg:justify-start gap-4 mb-8">
+                            <span class="text-[#86868b]">Stronger early decisions</span>
+                            <span class="text-primary">•</span>
+                            <span class="text-[#86868b]">Risks surfaced early</span>
+                            <span class="text-primary">•</span>
+                            <span class="text-[#86868b]">Clean execution</span>
+                        </div>
+                        
+                        <p class="text-lg text-[#86868b]">
+                            <span class="font-semibold text-[#1d1d1f]">We don't replace your team. We sharpen it.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION (Full Page) -->
+        <section id="services" class="section-highlight py-24 px-6 bg-neutral-surface/50">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-5xl font-black tracking-tight text-[#1d1d1f] mb-4">
+                        Our <span class="text-gradient">Engineering Services</span>
+                    </h2>
+                    <p class="text-lg text-[#86868b] max-w-2xl mx-auto">Comprehensive solutions for every stage of your engineering journey</p>
+                </div>
+                
+                <!-- Service Accordions -->
+                <div class="space-y-6 max-w-4xl mx-auto">
+                    <!-- Accordion 1 -->
+                    <div class="service-accordion glass rounded-3xl overflow-hidden hover-lift transition-all duration-500">
+                        <button class="w-full flex items-center justify-between p-8 text-left hover:bg-white/5 transition-colors" onclick="toggleAccordion(this)">
+                            <div class="flex items-center gap-6">
+                                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary to-primary-light flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined text-white text-3xl">design_services</span>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold mb-2">Product Design Engineering</h3>
+                                    <p class="text-gray-600">Transform concepts into manufacturable designs with precision engineering</p>
+                                </div>
+                            </div>
+                            <span class="material-symbols-outlined text-primary text-3xl transition-transform flex-shrink-0">expand_more</span>
+                        </button>
+                        
+                        <div class="service-content">
+                            <div class="px-8 pb-8">
+                                <div class="grid md:grid-cols-3 gap-8 border-t border-gray-200 pt-8">
+                                    <div>
+                                        <h4 class="text-xs font-bold uppercase tracking-wide text-gray-400 mb-3">What We Do</h4>
+                                        <ul class="text-sm text-gray-600 space-y-2">
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Concept feasibility study
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                DFM (Design for Manufacturing)
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Tolerance analysis
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Material selection optimization
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xs font-bold uppercase tracking-wide text-gray-400 mb-3">Value We Offer</h4>
+                                        <ul class="text-sm text-gray-600 space-y-2">
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Identify weak points early
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Optimize material usage
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Simplify assembly steps
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Reduce manufacturing complexity
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xs font-bold uppercase tracking-wide text-gray-400 mb-3">Business Impact</h4>
+                                        <ul class="text-sm text-gray-600 space-y-2">
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                30-50% reduced tooling costs
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Faster time to first prototype
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Higher first-pass yield
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="mt-8 flex justify-end">
+                                    <button class="bg-primary hover:bg-primary-light text-white font-semibold px-6 py-3 rounded-full transition-all hover-lift flex items-center gap-2">
+                                        Start a Design Project
+                                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion 2 -->
+                    <div class="service-accordion glass rounded-3xl overflow-hidden hover-lift transition-all duration-500">
+                        <button class="w-full flex items-center justify-between p-8 text-left hover:bg-white/5 transition-colors" onclick="toggleAccordion(this)">
+                            <div class="flex items-center gap-6">
+                                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary to-primary-light flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined text-white text-3xl">fact_check</span>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold mb-2">Product Validation & Testing</h3>
+                                    <p class="text-gray-600">Ensure your designs perform flawlessly in real-world conditions</p>
+                                </div>
+                            </div>
+                            <span class="material-symbols-outlined text-primary text-3xl transition-transform flex-shrink-0">expand_more</span>
+                        </button>
+                        
+                        <div class="service-content">
+                            <div class="px-8 pb-8">
+                                <div class="grid md:grid-cols-3 gap-8 border-t border-gray-200 pt-8">
+                                    <div>
+                                        <h4 class="text-xs font-bold uppercase tracking-wide text-gray-400 mb-3">What We Do</h4>
+                                        <ul class="text-sm text-gray-600 space-y-2">
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Virtual simulation (FEA/CFD)
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Physical prototype testing
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Lifecycle durability tests
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Environmental testing
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xs font-bold uppercase tracking-wide text-gray-400 mb-3">Value We Offer</h4>
+                                        <ul class="text-sm text-gray-600 space-y-2">
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Catch failure modes early
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Validate material choices
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Ensure regulatory compliance
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Performance benchmarking
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xs font-bold uppercase tracking-wide text-gray-400 mb-3">Business Impact</h4>
+                                        <ul class="text-sm text-gray-600 space-y-2">
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Zero late-stage surprises
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Higher product reliability
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Faster certification process
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="mt-8 flex justify-end">
+                                    <button class="bg-primary hover:bg-primary-light text-white font-semibold px-6 py-3 rounded-full transition-all hover-lift flex items-center gap-2">
+                                        Start Validation Project
+                                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion 3 -->
+                    <div class="service-accordion glass rounded-3xl overflow-hidden hover-lift transition-all duration-500">
+                        <button class="w-full flex items-center justify-between p-8 text-left hover:bg-white/5 transition-colors" onclick="toggleAccordion(this)">
+                            <div class="flex items-center gap-6">
+                                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary to-primary-light flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined text-white text-3xl">precision_manufacturing</span>
+                                </div>
+                                <div>
+                                    <h3 class="text-2xl font-bold mb-2">Engineering Automation</h3>
+                                    <p class="text-gray-600">Streamline workflows and eliminate repetitive tasks with smart automation</p>
+                                </div>
+                            </div>
+                            <span class="material-symbols-outlined text-primary text-3xl transition-transform flex-shrink-0">expand_more</span>
+                        </button>
+                        
+                        <div class="service-content">
+                            <div class="px-8 pb-8">
+                                <div class="grid md:grid-cols-3 gap-8 border-t border-gray-200 pt-8">
+                                    <div>
+                                        <h4 class="text-xs font-bold uppercase tracking-wide text-gray-400 mb-3">What We Do</h4>
+                                        <ul class="text-sm text-gray-600 space-y-2">
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Custom workflow scripts
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Automated BOM generation
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Quality check automation
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Report generation systems
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xs font-bold uppercase tracking-wide text-gray-400 mb-3">Value We Offer</h4>
+                                        <ul class="text-sm text-gray-600 space-y-2">
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Eliminate manual data entry
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Reduce human error
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Standardize output quality
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Accelerate design iterations
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-xs font-bold uppercase tracking-wide text-gray-400 mb-3">Business Impact</h4>
+                                        <ul class="text-sm text-gray-600 space-y-2">
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                30-50% engineering time saved
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Faster design iterations
+                                            </li>
+                                            <li class="flex items-start gap-2">
+                                                <span class="material-symbols-outlined text-primary text-sm mt-0.5">check</span>
+                                                Consistent output quality
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="mt-8 flex justify-end">
+                                    <button class="bg-primary hover:bg-primary-light text-white font-semibold px-6 py-3 rounded-full transition-all hover-lift flex items-center gap-2">
+                                        Automate Your Workflow
+                                        <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS SECTION (Full Page) -->
+        <section id="how-it-works" class="section-highlight py-24 px-6">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-20">
+                    <h2 class="text-3xl md:text-5xl font-black tracking-tight text-[#1d1d1f] mb-4">
+                        How It <span class="text-gradient">Works</span>
+                    </h2>
+                    <p class="text-lg text-[#86868b] max-w-2xl mx-auto">A streamlined process designed for engineering precision and clarity</p>
+                </div>
+                
+                <!-- Animated Timeline -->
+                <div class="relative">
+                    <!-- Timeline Line -->
+                    <div class="hidden lg:block absolute left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-primary to-primary-light transform -translate-x-1/2"></div>
+                    
+                    <!-- Timeline Items -->
+                    <div class="space-y-24 lg:space-y-0">
+                        <!-- Step 1 -->
+                        <div class="lg:flex lg:items-center lg:gap-12 timeline-item">
+                            <div class="lg:w-1/2 lg:text-right lg:pr-12 mb-8 lg:mb-0">
+                                <div class="inline-block">
+                                    <!-- Animated Step Number -->
+                                    <div class="relative w-24 h-24 rounded-full bg-gradient-to-br from-primary to-primary-light flex items-center justify-center mb-6 shadow-xl mx-auto lg:mx-0 lg:ml-auto animate-pulse-border">
+                                        <span class="text-white text-3xl font-black">1</span>
+                                        <div class="absolute -inset-2 rounded-full border-2 border-primary/30 animate-ping"></div>
+                                    </div>
+                                    <h3 class="text-2xl font-bold mb-2">Initial Discovery</h3>
+                                    <p class="text-[#86868b]">Share your engineering challenge and project requirements</p>
+                                </div>
+                            </div>
+                            <div class="lg:w-1/2 lg:pl-12">
+                                <div class="glass p-8 rounded-3xl hover-lift transition-all duration-500">
+                                    <div class="flex items-center gap-4 mb-6">
+                                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
+                                            <span class="material-symbols-outlined text-primary text-2xl">chat</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-xl">Expert Consultation</h4>
+                                            <p class="text-sm text-gray-500">60-minute deep dive into your challenge</p>
+                                        </div>
+                                    </div>
+                                    <ul class="space-y-3 text-gray-600">
+                                        <li class="flex items-start gap-3">
+                                            <span class="material-symbols-outlined text-primary mt-0.5 text-sm">check_circle</span>
+                                            <span>Technical requirements analysis</span>
+                                        </li>
+                                        <li class="flex items-start gap-3">
+                                            <span class="material-symbols-outlined text-primary mt-0.5 text-sm">check_circle</span>
+                                            <span>Risk assessment workshop</span>
+                                        </li>
+                                        <li class="flex items-start gap-3">
+                                            <span class="material-symbols-outlined text-primary mt-0.5 text-sm">check_circle</span>
+                                            <span>Success criteria definition</span>
+                                        </li>
+                                    </ul>
+                                    <div class="mt-6 pt-6 border-t border-gray-200">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-sm font-medium text-gray-500">Typical duration</span>
+                                            <span class="text-sm font-bold text-primary">1-2 days</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 2 -->
+                        <div class="lg:flex lg:items-center lg:gap-12 timeline-item">
+                            <div class="lg:w-1/2 lg:pr-12 order-2 lg:order-1">
+                                <div class="glass p-8 rounded-3xl hover-lift transition-all duration-500">
+                                    <div class="flex items-center gap-4 mb-6">
+                                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
+                                            <span class="material-symbols-outlined text-primary text-2xl">compass_calibration</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-xl">Strategy Development</h4>
+                                            <p class="text-sm text-gray-500">Custom validation plan creation</p>
+                                        </div>
+                                    </div>
+                                    <ul class="space-y-3 text-gray-600">
+                                        <li class="flex items-start gap-3">
+                                            <span class="material-symbols-outlined text-primary mt-0.5 text-sm">check_circle</span>
+                                            <span>Simulation strategy development</span>
+                                        </li>
+                                        <li class="flex items-start gap-3">
+                                            <span class="material-symbols-outlined text-primary mt-0.5 text-sm">check_circle</span>
+                                            <span>Validation plan creation</span>
+                                        </li>
+                                        <li class="flex items-start gap-3">
+                                            <span class="material-symbols-outlined text-primary mt-0.5 text-sm">check_circle</span>
+                                            <span>Milestone timeline establishment</span>
+                                        </li>
+                                    </ul>
+                                    <div class="mt-6 pt-6 border-t border-gray-200">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-sm font-medium text-gray-500">Typical duration</span>
+                                            <span class="text-sm font-bold text-primary">3-5 days</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="lg:w-1/2 lg:text-left lg:pl-12 mb-8 lg:mb-0 order-1 lg:order-2">
+                                <div class="inline-block">
+                                    <!-- Animated Step Number -->
+                                    <div class="relative w-24 h-24 rounded-full bg-gradient-to-br from-primary to-primary-light flex items-center justify-center mb-6 shadow-xl mx-auto lg:mx-0 animate-pulse-border animation-delay-500">
+                                        <span class="text-white text-3xl font-black">2</span>
+                                        <div class="absolute -inset-2 rounded-full border-2 border-primary/30 animate-ping animation-delay-1000"></div>
+                                    </div>
+                                    <h3 class="text-2xl font-bold mb-2">Strategic Planning</h3>
+                                    <p class="text-[#86868b]">Define clear validation paths and success metrics</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Step 3 -->
+                        <div class="lg:flex lg:items-center lg:gap-12 timeline-item">
+                            <div class="lg:w-1/2 lg:text-right lg:pr-12 mb-8 lg:mb-0">
+                                <div class="inline-block">
+                                    <!-- Animated Step Number -->
+                                    <div class="relative w-24 h-24 rounded-full bg-gradient-to-br from-primary to-primary-light flex items-center justify-center mb-6 shadow-xl mx-auto lg:mx-0 lg:ml-auto animate-pulse-border animation-delay-1000">
+                                        <span class="text-white text-3xl font-black">3</span>
+                                        <div class="absolute -inset-2 rounded-full border-2 border-primary/30 animate-ping animation-delay-1500"></div>
+                                    </div>
+                                    <h3 class="text-2xl font-bold mb-2">Execution & Validation</h3>
+                                    <p class="text-[#86868b]">Implement solutions with continuous validation</p>
+                                </div>
+                            </div>
+                            <div class="lg:w-1/2 lg:pl-12">
+                                <div class="glass p-8 rounded-3xl hover-lift transition-all duration-500">
+                                    <div class="flex items-center gap-4 mb-6">
+                                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
+                                            <span class="material-symbols-outlined text-primary text-2xl">rocket_launch</span>
+                                        </div>
+                                        <div>
+                                            <h4 class="font-bold text-xl">Implementation Phase</h4>
+                                            <p class="text-sm text-gray-500">Agile execution with regular checkpoints</p>
+                                        </div>
+                                    </div>
+                                    <ul class="space-y-3 text-gray-600">
+                                        <li class="flex items-start gap-3">
+                                            <span class="material-symbols-outlined text-primary mt-0.5 text-sm">check_circle</span>
+                                            <span>Real-time progress tracking</span>
+                                        </li>
+                                        <li class="flex items-start gap-3">
+                                            <span class="material-symbols-outlined text-primary mt-0.5 text-sm">check_circle</span>
+                                            <span>Data-driven decision making</span>
+                                        </li>
+                                        <li class="flex items-start gap-3">
+                                            <span class="material-symbols-outlined text-primary mt-0.5 text-sm">check_circle</span>
+                                            <span>Confidence-backed outcomes</span>
+                                        </li>
+                                    </ul>
+                                    <div class="mt-6 pt-6 border-t border-gray-200">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-sm font-medium text-gray-500">Project dependent</span>
+                                            <span class="text-sm font-bold text-primary">2-8 weeks</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Process Visualization -->
+                <div class="mt-20 glass p-8 rounded-3xl">
+                    <h3 class="text-2xl font-bold mb-8 text-center">Our Process Timeline</h3>
+                    <div class="relative">
+                        <!-- Progress Bar -->
+                        <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="h-full bg-gradient-to-r from-primary via-primary-light to-primary rounded-full w-0 animate-progress-fill" style="--progress-width: 100%;"></div>
+                        </div>
+                        
+                        <!-- Process Steps -->
+                        <div class="flex justify-between mt-8">
+                            <div class="text-center">
+                                <div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center mx-auto mb-2 shadow-lg">
+                                    <span class="material-symbols-outlined">chat</span>
+                                </div>
+                                <div class="text-sm font-medium">Discovery</div>
+                                <div class="text-xs text-gray-500">Days 1-2</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center mx-auto mb-2 shadow-lg">
+                                    <span class="material-symbols-outlined">compass_calibration</span>
+                                </div>
+                                <div class="text-sm font-medium">Planning</div>
+                                <div class="text-xs text-gray-500">Days 3-5</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center mx-auto mb-2 shadow-lg">
+                                    <span class="material-symbols-outlined">play_arrow</span>
+                                </div>
+                                <div class="text-sm font-medium">Execution</div>
+                                <div class="text-xs text-gray-500">Weeks 1-2</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center mx-auto mb-2 shadow-lg">
+                                    <span class="material-symbols-outlined">verified</span>
+                                </div>
+                                <div class="text-sm font-medium">Validation</div>
+                                <div class="text-xs text-gray-500">Weeks 3-4</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center mx-auto mb-2 shadow-lg">
+                                    <span class="material-symbols-outlined">flag</span>
+                                </div>
+                                <div class="text-sm font-medium">Delivery</div>
+                                <div class="text-xs text-gray-500">Week 5+</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- CTA -->
+                <div class="mt-16 text-center">
+                    <button class="group bg-gradient-to-r from-primary to-primary-light hover:from-primary-light hover:to-primary text-white text-lg font-bold px-10 py-4 rounded-full transition-all hover-lift hover:shadow-2xl animate-pulse-border">
+                        <span class="relative z-10 flex items-center justify-center gap-3">
+                            Start Your Engineering Project
+                            <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESULTS SECTION -->
+        <section id="results" class="section-highlight py-24 px-6 bg-gradient-to-b from-white to-neutral-surface/50">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-5xl font-black tracking-tight text-[#1d1d1f] mb-4">
+                        Measurable <span class="text-gradient">Results</span>
+                    </h2>
+                    <p class="text-lg text-[#86868b] max-w-2xl mx-auto">Success measured in confidence, time saved, and risks eliminated</p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <!-- Success Metrics -->
+                    <div class="space-y-8">
+                        <div class="glass p-8 rounded-3xl hover-lift transition-all duration-500">
+                            <div class="flex items-center justify-between mb-6">
+                                <h3 class="text-xl font-bold">Client Success Metrics</h3>
+                                <span class="material-symbols-outlined text-primary">trending_up</span>
+                            </div>
+                            
+                            <div class="space-y-6">
+                                <!-- Metric 1 -->
+                                <div>
+                                    <div class="flex justify-between mb-2">
+                                        <span class="font-medium">Timeline Reduction</span>
+                                        <span class="font-bold text-primary">40%</span>
+                                    </div>
+                                    <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                        <div class="h-full bg-gradient-to-r from-primary to-primary-light rounded-full animate-progress-fill" style="--progress-width: 40%;"></div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Metric 2 -->
+                                <div>
+                                    <div class="flex justify-between mb-2">
+                                        <span class="font-medium">Cost Savings</span>
+                                        <span class="font-bold text-primary">35%</span>
+                                    </div>
+                                    <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                        <div class="h-full bg-gradient-to-r from-primary to-primary-light rounded-full animate-progress-fill" style="--progress-width: 35%; animation-delay: 0.3s;"></div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Metric 3 -->
+                                <div>
+                                    <div class="flex justify-between mb-2">
+                                        <span class="font-medium">Rework Reduction</span>
+                                        <span class="font-bold text-primary">85%</span>
+                                    </div>
+                                    <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                        <div class="h-full bg-gradient-to-r from-primary to-primary-light rounded-full animate-progress-fill" style="--progress-width: 85%; animation-delay: 0.6s;"></div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Metric 4 -->
+                                <div>
+                                    <div class="flex justify-between mb-2">
+                                        <span class="font-medium">Confidence Level</span>
+                                        <span class="font-bold text-primary">98%</span>
+                                    </div>
+                                    <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                        <div class="h-full bg-gradient-to-r from-primary to-primary-light rounded-full animate-progress-fill" style="--progress-width: 98%; animation-delay: 0.9s;"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Testimonial -->
+                        <div class="glass p-8 rounded-3xl hover-lift transition-all duration-500">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-14 h-14 rounded-full bg-gradient-to-br from-primary to-primary-light flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-white text-2xl">engineering</span>
+                                </div>
+                                <div>
+                                    <div class="font-bold">Alex Rivera</div>
+                                    <div class="text-sm text-gray-500">Founder & Lead Engineer</div>
+                                </div>
+                            </div>
+                            <blockquote class="text-gray-600 italic">
+                                "Veera transformed our engineering process. What used to take months of trial and error now takes weeks of confident execution."
+                            </blockquote>
+                        </div>
+                    </div>
+                    
+                    <!-- Results Visualization -->
+                    <div class="glass p-8 rounded-3xl hover-lift transition-all duration-500">
+                        <h3 class="text-2xl font-bold mb-8">Success Looks Like A Calm Program</h3>
+                        
+                        <!-- Image -->
+                        <div class="relative mb-8 rounded-2xl overflow-hidden">
+                            <img src="images/Hi_Res/freepik__professional-image-of-a-senior-product-or-engineer__2606.png" 
+                                 alt="Professional team collaborating on engineering solutions" 
+                                 class="w-full h-auto object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4 group">
+                                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-green-100 to-green-50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+                                    <span class="material-symbols-outlined text-green-600">check</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Risks Visible Early</h4>
+                                    <p class="text-sm text-gray-600">Potential issues identified before tooling, saving 30-50% in rework costs</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4 group">
+                                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-green-100 to-green-50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+                                    <span class="material-symbols-outlined text-green-600">check</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Faster Development Cycles</h4>
+                                    <p class="text-sm text-gray-600">Reduce time-to-market by 40% with parallel validation workflows</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4 group">
+                                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-green-100 to-green-50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+                                    <span class="material-symbols-outlined text-green-600">check</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Confident Design Freeze</h4>
+                                    <p class="text-sm text-gray-600">Make final decisions with 95% confidence in performance outcomes</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start gap-4 group">
+                                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-green-100 to-green-50 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+                                    <span class="material-symbols-outlined text-green-600">check</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold mb-1">Smooth Manufacturing Transition</h4>
+                                    <p class="text-sm text-gray-600">Zero surprise engineering changes after production begins</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 pt-8 border-t border-gray-200">
+                            <div class="grid grid-cols-3 gap-4 text-center">
+                                <div>
+                                    <div class="text-2xl font-black text-primary">98%</div>
+                                    <div class="text-xs text-gray-600">Satisfaction</div>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-black text-primary">40%</div>
+                                    <div class="text-xs text-gray-600">Faster</div>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-black text-primary">$2.1M</div>
+                                    <div class="text-xs text-gray-600">Avg. Saved</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section-highlight py-24 px-6">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-5xl font-black tracking-tight text-[#1d1d1f] mb-4">
+                        Trusted partner.  <span class="text-gradient">Built for outcomes.</span>
+                    </h2>
+                    <p class="text-lg text-[#86868b] max-w-2xl mx-auto">Clarity before speed , Simple over complex , Ownership over handoffs , Calm execution</p>
+                </div>
+                
+                <!-- Principles Grid -->
+                <div class="grid md:grid-cols-2 gap-12">
+                    <!-- We Say -->
+                    <div class="glass p-8 rounded-3xl hover-lift transition-all duration-500">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-green-500 to-emerald-600 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-white text-2xl">check_circle</span>
+                            </div>
+                            <h3 class="text-2xl font-bold">We Say</h3>
+                        </div>
+                        <ul class="space-y-6">
+                            <li class="flex gap-4 p-4 rounded-xl bg-gradient-to-r from-green-50 to-emerald-50/50 hover:from-green-100 transition-all group">
+                                <div class="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined text-green-600 text-sm">check</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">"Here is the evidence for decision A."</h4>
+                                    <p class="text-sm text-gray-600 mt-1">Data-driven recommendations with clear validation</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4 p-4 rounded-xl bg-gradient-to-r from-green-50 to-emerald-50/50 hover:from-green-100 transition-all group">
+                                <div class="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined text-green-600 text-sm">check</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">"This tolerance stack will fail at assembly."</h4>
+                                    <p class="text-sm text-gray-600 mt-1">Proactive identification of failure points</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4 p-4 rounded-xl bg-gradient-to-r from-green-50 to-emerald-50/50 hover:from-green-100 transition-all group">
+                                <div class="w-8 h-8 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined text-green-600 text-sm">check</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">"Let's validate this before the design freeze."</h4>
+                                    <p class="text-sm text-gray-600 mt-1">Strategic timing for maximum impact</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- We Don't Say -->
+                    <div class="glass p-8 rounded-3xl hover-lift transition-all duration-500">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-red-500 to-rose-600 flex items-center justify-center">
+                                <span class="material-symbols-outlined text-white text-2xl">close</span>
+                            </div>
+                            <h3 class="text-2xl font-bold">We Don't Say</h3>
+                        </div>
+                        <ul class="space-y-6">
+                            <li class="flex gap-4 p-4 rounded-xl bg-gradient-to-r from-red-50 to-rose-50/50 hover:from-red-100 transition-all group">
+                                <div class="w-8 h-8 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined text-red-600 text-sm">close</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">"That's not in our scope."</h4>
+                                    <p class="text-sm text-gray-600 mt-1">We find solutions, not limitations</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4 p-4 rounded-xl bg-gradient-to-r from-red-50 to-rose-50/50 hover:from-red-100 transition-all group">
+                                <div class="w-8 h-8 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined text-red-600 text-sm">close</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">"We'll fix it in the next revision."</h4>
+                                    <p class="text-sm text-gray-600 mt-1">We get it right the first time</p>
+                                </div>
+                            </li>
+                            <li class="flex gap-4 p-4 rounded-xl bg-gradient-to-r from-red-50 to-rose-50/50 hover:from-red-100 transition-all group">
+                                <div class="w-8 h-8 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0">
+                                    <span class="material-symbols-outlined text-red-600 text-sm">close</span>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold">"Trust us, it should work."</h4>
+                                    <p class="text-sm text-gray-600 mt-1">We provide evidence, not assumptions</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- CTA -->
+                <div class="mt-16 text-center">
+                    <button class="group bg-gradient-to-r from-primary to-primary-light hover:from-primary-light hover:to-primary text-white text-lg font-bold px-10 py-4 rounded-full transition-all hover-lift hover:shadow-2xl animate-pulse-border">
+                        <span class="relative z-10 flex items-center justify-center gap-3">
+                            <span class="wave-hand">👋</span>
+                            Talk to an Engineering Expert
+                            <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section-highlight py-24 px-6 bg-gradient-to-br from-primary/5 via-white to-primary/5">
+            <div class="max-w-[1200px] mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-5xl font-black tracking-tight text-[#1d1d1f] mb-4">
+                        Let’s <span class="text-gradient"> take the guesswork out of engineering.</span>
+                    </h2>
+                    <p class="text-lg text-[#86868b] max-w-2xl mx-auto">Share your program stage and top risk. We’ll respond with clear next steps.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                    <!-- Contact Info -->
+                    <div class="space-y-8">
+                        <div class="glass p-8 rounded-3xl hover-lift transition-all duration-300">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-primary text-2xl">mail</span>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold">Email Us</h3>
+                                    <p class="text-gray-600">Response within 24 hours</p>
+                                </div>
+                            </div>
+                            <a href="mailto:contact@veera.global" class="text-primary font-semibold hover:text-primary-light transition-colors">
+                                contact@veera.global
+                            </a>
+                        </div>
+                        
+                        <div class="glass p-8 rounded-3xl hover-lift transition-all duration-300">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-primary text-2xl">call</span>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold">Call Us</h3>
+                                    <p class="text-gray-600">Speak directly with an expert</p>
+                                </div>
+                            </div>
+                            <a href="tel:+919944899008" class="text-primary font-semibold hover:text-primary-light transition-colors">
+                                +19 99448 99008
+                            </a>
+                        </div>
+                        
+                        <div class="glass p-8 rounded-3xl hover-lift transition-all duration-300">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center">
+                                    <span class="material-symbols-outlined text-primary text-2xl">schedule</span>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold">Office Hours</h3>
+                                    <p class="text-gray-600">We're here when you need us</p>
+                                </div>
+                            </div>
+                            <div class="space-y-2">
+                                <p class="text-gray-700">Mon-Fri: 9AM-6PM IST</p>
+                                <p class="text-gray-700">Sat: 9AM-1PM IST</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="glass p-8 rounded-3xl hover-lift transition-all duration-300">
+                        <form class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="group">
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">Name</label>
+                                    <input type="text" 
+                                           class="w-full rounded-xl border-gray-200 bg-white/50 text-gray-900 focus:border-primary focus:ring-primary px-4 py-3 transition-all hover:bg-white"
+                                           placeholder="Your name"
+                                           required>
+                                </div>
+                                
+                                <div class="group">
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">Company</label>
+                                    <input type="text" 
+                                           class="w-full rounded-xl border-gray-200 bg-white/50 text-gray-900 focus:border-primary focus:ring-primary px-4 py-3 transition-all hover:bg-white"
+                                           placeholder="Your company"
+                                           required>
+                                </div>
+                            </div>
+                            
+                            <div class="group">
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Email</label>
+                                <input type="email" 
+                                       class="w-full rounded-xl border-gray-200 bg-white/50 text-gray-900 focus:border-primary focus:ring-primary px-4 py-3 transition-all hover:bg-white"
+                                       placeholder="you@company.com"
+                                       required>
+                            </div>
+                            
+                            <div class="group">
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Program Stage</label>
+                                <select class="w-full rounded-xl border-gray-200 bg-white/50 text-gray-900 focus:border-primary focus:ring-primary px-4 py-3 transition-all hover:bg-white">
+                                    <option>Concept / Research</option>
+                                    <option>Design / Engineering</option>
+                                    <option>Prototyping</option>
+                                    <option>Pre-production</option>
+                                    <option>Manufacturing</option>
+                                </select>
+                            </div>
+                            
+                            <div class="group">
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Your Challenge</label>
+                                <textarea class="w-full rounded-xl border-gray-200 bg-white/50 text-gray-900 focus:border-primary focus:ring-primary px-4 py-3 transition-all hover:bg-white" 
+                                          placeholder="What engineering challenge are you facing?"
+                                          rows="4"
+                                          required></textarea>
+                            </div>
+                            
+                            <button type="submit" 
+                                    class="w-full bg-gradient-to-r from-primary to-primary-light hover:from-primary-light hover:to-primary text-white font-bold py-4 rounded-xl transition-all hover-lift hover:shadow-xl">
+                                Send Message to Expert
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1d1d1f] text-white py-16 px-6">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+						<img src="images/logo/VEERA_White/fulllogo_transparent_nobuffer.png" 
+							 alt="Veera Engineering Logo" 
+							 class="h-8 w-8">
+						<h2 class="font-bold text-lg">Veera Engineering & Technologies</h2>
+					</div>
+                    <p class="text-gray-400 text-sm">Bringing clarity and confidence to engineering teams worldwide.</p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#how-it-works" class="hover:text-white transition-colors">How It Works</a></li>
+                        <li><a href="#results" class="hover:text-white transition-colors">Results</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Resources -->
+                <div>
+                    <h3 class="font-bold mb-4">Resources</h3>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                        <li><a target="_blank" href="Veera_Engineering_and_Technologies_Privacy_Policy.pdf" class="hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a target="_blank" href="Veera_Engineering_and_Technologies_Terms_and_Conditions.pdf" class="hover:text-white transition-colors">Terms and Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Social -->
+                <div>
+                    <h3 class="font-bold mb-4">Connect</h3>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary transition-all hover:scale-110">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary transition-all hover:scale-110">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-primary transition-all hover:scale-110">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800 text-center text-gray-400 text-sm">
+                <p>© 2025 Veera Engineering & Technologies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+	<script src="script.js"></script>
+</body>
+</html>
